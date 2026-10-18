@@ -1,0 +1,761 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><title>Movies Out Now in Theaters (2026) | Rotten Tomatoes</title></head>
+<body>
+<script id="pageInfo" type="application/json">
+        {"startCursor":"MA==","endCursor":"Mjc=","hasNextPage":true,"hasPreviousPage":false}
+       </script>
+<bottom-sheet-menu data-discoveryfiltersmanager="bottomSheetMenu:cta1,cta2,hidden" data-filter="sort" data-qa="discovery-filter-sort-options" data-watchlistfiltersmanager="bottomSheetMenu:cta1,cta2,hidden" hidden="">
+        <span class="label" data-qa="title" slot="title">
+         Sort
+        </span>
+        <a data-discoveryfiltersmanager="menuClose:click" data-qa="close-btn" data-watchlistfiltersmanager="menuClose:click" href="#" slot="close">
+         <rt-icon icon="close" size-pixel="20">
+         </rt-icon>
+         <span class="sr-only">
+          Close
+         </span>
+        </a>
+        <select-radio-group data-discoveryfiltersmanager="radio:checked" data-watchlistfiltersmanager="radio:checked" is-menu="true" name="sort" slot="content">
+         <select-label data-qa="option-popular" data-row="popular" slot="row">
+          <span class="label label--small upper" slot="label">
+           Most popular
+          </span>
+          <select-radio slot="input" value="popular">
+          </select-radio>
+         </select-label>
+         <select-label data-qa="option-newest" data-row="newest" slot="row">
+          <span class="label label--small upper" slot="label">
+           Newest
+          </span>
+          <select-radio slot="input" value="newest">
+          </select-radio>
+         </select-label>
+         <select-label data-qa="option-top_box_office" data-row="top_box_office" slot="row">
+          <span class="label label--small upper" slot="label">
+           Top Box Office
+          </span>
+          <select-radio slot="input" value="top_box_office">
+          </select-radio>
+         </select-label>
+         <select-label data-qa="option-a_z" data-row="a_z" slot="row">
+          <span class="label label--small upper" slot="label">
+           A → Z
+          </span>
+          <select-radio slot="input" value="a_z">
+          </select-radio>
+         </select-label>
+         <select-label data-qa="option-critic_highest" data-row="critic_highest" slot="row">
+          <span class="label label--small upper" slot="label">
+           Tomatometer
+           <sup>
+            ®
+           </sup>
+           (highest)
+          </span>
+          <select-radio slot="input" value="critic_highest">
+          </select-radio>
+         </select-label>
+         <select-label data-qa="option-critic_lowest" data-row="critic_lowest" slot="row">
+          <span class="label label--small upper" slot="label">
+           Tomatometer
+           <sup>
+            ®
+           </sup>
+           (lowest)
+          </span>
+          <select-radio slot="input" value="critic_lowest">
+          </select-radio>
+         </select-label>
+         <select-label data-qa="option-audience_highest" data-row="audience_highest" slot="row">
+          <span class="label label--small upper" slot="label">
+           Popcornmeter (highest)
+          </span>
+          <select-radio slot="input" value="audience_highest">
+          </select-radio>
+         </select-label>
+         <select-label data-qa="option-audience_lowest" data-row="audience_lowest" slot="row">
+          <span class="label label--small upper" slot="label">
+           Popcornmeter (lowest)
+          </span>
+          <select-radio slot="input" value="audience_lowest">
+          </select-radio>
+         </select-label>
+        </select-radio-group>
+       </bottom-sheet-menu>
+<bottom-sheet-menu data-discoveryfiltersmanager="bottomSheetMenu:cta1,cta2,hidden" data-filter="genres" data-qa="discovery-filter-genres-options" data-watchlistfiltersmanager="bottomSheetMenu:cta1,cta2,hidden" hidden="">
+        <span class="label" data-qa="title" slot="title">
+         Genre
+        </span>
+        <a class="a--xshort" data-qa="clear-all-btn" href="#" slot="cta-1">
+         Clear all
+        </a>
+        <a data-discoveryfiltersmanager="menuClose:click" data-qa="close-btn" data-watchlistfiltersmanager="menuClose:click" href="#" slot="close">
+         <rt-icon icon="close" size-pixel="20">
+         </rt-icon>
+         <span class="sr-only">
+          Close
+         </span>
+        </a>
+        <select-checkbox-group name="genres" slot="content">
+         <select-label data-qa="option-action" slot="row">
+          <span class="label label--small upper" slot="label">
+           Action
+          </span>
+          <select-checkbox slot="input" value="action">
+          </select-checkbox>
+         </select-label>
+         <select-label data-qa="option-adventure" slot="row">
+          <span class="label label--small upper" slot="label">
+           Adventure
+          </span>
+          <select-checkbox slot="input" value="adventure">
+          </select-checkbox>
+         </select-label>
+         <select-label data-qa="option-animation" slot="row">
+          <span class="label label--small upper" slot="label">
+           Animation
+          </span>
+          <select-checkbox slot="input" value="animation">
+          </select-checkbox>
+         </select-label>
+         <select-label data-qa="option-anime" slot="row">
+          <span class="label label--small upper" slot="label">
+           Anime
+          </span>
+          <select-checkbox slot="input" value="anime">
+          </select-checkbox>
+         </select-label>
+         <select-label data-qa="option-biography" slot="row">
+          <span class="label label--small upper" slot="label">
+           Biography
+          </span>
+          <select-checkbox slot="input" value="biography">
+          </select-checkbox>
+         </select-label>
+         <select-label data-qa="option-comedy" slot="row">
+          <span class="label label--small upper" slot="label">
+           Comedy
+          </span>
+          <select-checkbox slot="input" value="comedy">
+          </select-checkbox>
+         </select-label>
+         <select-label data-qa="option-crime" slot="row">
+          <span class="label label--small upper" slot="label">
+           Crime
+          </span>
+          <select-checkbox slot="input" value="crime">
+          </select-checkbox>
+         </select-label>
+         <select-label data-qa="option-documentary" slot="row">
+          <span class="label label--small upper" slot="label">
+           Documentary
+          </span>
+          <select-checkbox slot="input" value="documentary">
+          </select-checkbox>
+         </select-label>
+         <select-label data-qa="option-drama" slot="row">
+          <span class="label label--small upper" slot="label">
+           Drama
+          </span>
+          <select-checkbox slot="input" value="drama">
+          </select-checkbox>
+         </select-label>
+         <select-label data-qa="option-entertainment" slot="row">
+          <span class="label label--small upper" slot="label">
+           Entertainment
+          </span>
+          <select-checkbox slot="input" value="entertainment">
+          </select-checkbox>
+         </select-label>
+         <select-label data-qa="option-faith_and_spirituality" slot="row">
+          <span class="label label--small upper" slot="label">
+           Faith &amp; Spirituality
+          </span>
+          <select-checkbox slot="input" value="faith_and_spirituality">
+          </select-checkbox>
+         </select-label>
+         <select-label data-qa="option-fantasy" slot="row">
+          <span class="label label--small upper" slot="label">
+           Fantasy
+          </span>
+          <select-checkbox slot="input" value="fantasy">
+          </select-checkbox>
+         </select-label>
+         <select-label data-qa="option-game_show" slot="row">
+          <span class="label label--small upper" slot="label">
+           Game Show
+          </span>
+          <select-checkbox slot="input" value="game_show">
+          </select-checkbox>
+         </select-label>
+         <select-label data-qa="option-lgbtq" slot="row">
+          <span class="label label--small upper" slot="label">
+           LGBTQ+
+          </span>
+          <select-checkbox slot="input" value="lgbtq">
+          </select-checkbox>
+         </select-label>
+         <select-label data-qa="option-health_and_wellness" slot="row">
+          <span class="label label--small upper" slot="label">
+           Health &amp; Wellness
+          </span>
+          <select-checkbox slot="input" value="health_and_wellness">
+          </select-checkbox>
+         </select-label>
+         <select-label data-qa="option-history" slot="row">
+          <span class="label label--small upper" slot="label">
+           History
+          </span>
+          <select-checkbox slot="input" value="history">
+          </select-checkbox>
+         </select-label>
+         <select-label data-qa="option-holiday" slot="row">
+          <span class="label label--small upper" slot="label">
+           Holiday
+          </span>
+          <select-checkbox slot="input" value="holiday">
+          </select-checkbox>
+         </select-label>
+         <select-label data-qa="option-horror" slot="row">
+          <span class="label label--small upper" slot="label">
+           Horror
+          </span>
+          <select-checkbox slot="input" value="horror">
+          </select-checkbox>
+         </select-label>
+         <select-label data-qa="option-house_and_garden" slot="row">
+          <span class="label label--small upper" slot="label">
+           House &amp; Garden
+          </span>
+          <select-checkbox slot="input" value="house_and_garden">
+          </select-checkbox>
+         </select-label>
+         <select-label data-qa="option-kids_and_family" slot="row">
+          <span class="label label--small upper" slot="label">
+           Kids &amp; Family
+          </span>
+          <select-checkbox slot="input" value="kids_and_family">
+          </select-checkbox>
+         </select-label>
+         <select-label data-qa="option-music" slot="row">
+          <span class="label label--small upper" slot="label">
+           Music
+          </span>
+          <select-checkbox slot="input" value="music">
+          </select-checkbox>
+         </select-label>
+         <select-label data-qa="option-musical" slot="row">
+          <span class="label label--small upper" slot="label">
+           Musical
+          </span>
+          <select-checkbox slot="input" value="musical">
+          </select-checkbox>
+         </select-label>
+         <select-label data-qa="option-mystery_and_thriller" slot="row">
+          <span class="label label--small upper" slot="label">
+           Mystery &amp; Thriller
+          </span>
+          <select-checkbox slot="input" value="mystery_and_thriller">
+          </select-checkbox>
+         </select-label>
+         <select-label data-qa="option-nature" slot="row">
+          <span class="label label--small upper" slot="label">
+           Nature
+          </span>
+          <select-checkbox slot="input" value="nature">
+          </select-checkbox>
+         </select-label>
+         <select-label data-qa="option-news" slot="row">
+          <span class="label label--small upper" slot="label">
+           News
+          </span>
+          <select-checkbox slot="input" value="news">
+          </select-checkbox>
+         </select-label>
+         <select-label data-qa="option-reality" slot="row">
+          <span class="label label--small upper" slot="label">
+           Reality
+          </span>
+          <select-checkbox slot="input" value="reality">
+          </select-checkbox>
+         </select-label>
+         <select-label data-qa="option-romance" slot="row">
+          <span class="label label--small upper" slot="label">
+           Romance
+          </span>
+          <select-checkbox slot="input" value="romance">
+          </select-checkbox>
+         </select-label>
+         <select-label data-qa="option-sci_fi" slot="row">
+          <span class="label label--small upper" slot="label">
+           Sci-Fi
+          </span>
+          <select-checkbox slot="input" value="sci_fi">
+          </select-checkbox>
+         </select-label>
+         <select-label data-qa="option-short" slot="row">
+          <span class="label label--small upper" slot="label">
+           Short
+          </span>
+          <select-checkbox slot="input" value="short">
+          </select-checkbox>
+         </select-label>
+         <select-label data-qa="option-soap" slot="row">
+          <span class="label label--small upper" slot="label">
+           Soap
+          </span>
+          <select-checkbox slot="input" value="soap">
+          </select-checkbox>
+         </select-label>
+         <select-label data-qa="option-special_interest" slot="row">
+          <span class="label label--small upper" slot="label">
+           Special Interest
+          </span>
+          <select-checkbox slot="input" value="special_interest">
+          </select-checkbox>
+         </select-label>
+         <select-label data-qa="option-sports" slot="row">
+          <span class="label label--small upper" slot="label">
+           Sports
+          </span>
+          <select-checkbox slot="input" value="sports">
+          </select-checkbox>
+         </select-label>
+         <select-label data-qa="option-stand_up" slot="row">
+          <span class="label label--small upper" slot="label">
+           Stand-Up
+          </span>
+          <select-checkbox slot="input" value="stand_up">
+          </select-checkbox>
+         </select-label>
+         <select-label data-qa="option-talk_show" slot="row">
+          <span class="label label--small upper" slot="label">
+           Talk Show
+          </span>
+          <select-checkbox slot="input" value="talk_show">
+          </select-checkbox>
+         </select-label>
+         <select-label data-qa="option-travel" slot="row">
+          <span class="label label--small upper" slot="label">
+           Travel
+          </span>
+          <select-checkbox slot="input" value="travel">
+          </select-checkbox>
+         </select-label>
+         <select-label data-qa="option-variety" slot="row">
+          <span class="label label--small upper" slot="label">
+           Variety
+          </span>
+          <select-checkbox slot="input" value="variety">
+          </select-checkbox>
+         </select-label>
+         <select-label data-qa="option-war" slot="row">
+          <span class="label label--small upper" slot="label">
+           War
+          </span>
+          <select-checkbox slot="input" value="war">
+          </select-checkbox>
+         </select-label>
+         <select-label data-qa="option-western" slot="row">
+          <span class="label label--small upper" slot="label">
+           Western
+          </span>
+          <select-checkbox slot="input" value="western">
+          </select-checkbox>
+         </select-label>
+        </select-checkbox-group>
+        <button data-qa="apply-btn" slot="cta-2">
+         Apply
+        </button>
+       </bottom-sheet-menu>
+<bottom-sheet-menu data-discoveryfiltersmanager="bottomSheetMenu:cta1,cta2,hidden" data-filter="ratings" data-qa="discovery-filter-ratings-options" data-watchlistfiltersmanager="bottomSheetMenu:cta1,cta2,hidden" hidden="">
+        <span class="label" data-qa="title" slot="title">
+         Rating
+        </span>
+        <a class="a--xshort" data-qa="clear-all-btn" href="#" slot="cta-1">
+         Clear all
+        </a>
+        <a data-discoveryfiltersmanager="menuClose:click" data-qa="close-btn" data-watchlistfiltersmanager="menuClose:click" href="#" slot="close">
+         <rt-icon icon="close" size-pixel="20">
+         </rt-icon>
+         <span class="sr-only">
+          Close
+         </span>
+        </a>
+        <select-checkbox-group name="ratings" slot="content">
+         <select-label data-qa="option-g" slot="row">
+          <span class="label label--small upper" slot="label">
+           G
+          </span>
+          <select-checkbox slot="input" value="g">
+          </select-checkbox>
+         </select-label>
+         <select-label data-qa="option-pg" slot="row">
+          <span class="label label--small upper" slot="label">
+           PG
+          </span>
+          <select-checkbox slot="input" value="pg">
+          </select-checkbox>
+         </select-label>
+         <select-label data-qa="option-pg_13" slot="row">
+          <span class="label label--small upper" slot="label">
+           PG-13
+          </span>
+          <select-checkbox slot="input" value="pg_13">
+          </select-checkbox>
+         </select-label>
+         <select-label data-qa="option-r" slot="row">
+          <span class="label label--small upper" slot="label">
+           R
+          </span>
+          <select-checkbox slot="input" value="r">
+          </select-checkbox>
+         </select-label>
+         <select-label data-qa="option-nc_17" slot="row">
+          <span class="label label--small upper" slot="label">
+           NC-17
+          </span>
+          <select-checkbox slot="input" value="nc_17">
+          </select-checkbox>
+         </select-label>
+         <select-label data-qa="option-nr" slot="row">
+          <span class="label label--small upper" slot="label">
+           Not rated
+          </span>
+          <select-checkbox slot="input" value="nr">
+          </select-checkbox>
+         </select-label>
+         <select-label data-qa="option-ur" slot="row">
+          <span class="label label--small upper" slot="label">
+           Unrated
+          </span>
+          <select-checkbox slot="input" value="ur">
+          </select-checkbox>
+         </select-label>
+        </select-checkbox-group>
+        <button data-qa="apply-btn" slot="cta-2">
+         Apply
+        </button>
+       </bottom-sheet-menu>
+<bottom-sheet-menu data-discoveryfiltersmanager="bottomSheetMenu:cta1,cta2,hidden" data-filter="audience" data-qa="discovery-filter-audience-options" data-watchlistfiltersmanager="bottomSheetMenu:cta1,cta2,hidden" hidden="">
+        <span class="label" data-qa="title" slot="title">
+         Popcornmeter
+        </span>
+        <a class="a--xshort" data-qa="clear-all-btn" href="#" slot="cta-1">
+         Clear all
+        </a>
+        <a data-discoveryfiltersmanager="menuClose:click" data-qa="close-btn" data-watchlistfiltersmanager="menuClose:click" href="#" slot="close">
+         <rt-icon icon="close" size-pixel="20">
+         </rt-icon>
+         <span class="sr-only">
+          Close
+         </span>
+        </a>
+        <select-checkbox-group name="audience" slot="content">
+         <select-label data-qa="option-verified_hot" slot="row">
+          <score-icon-audience certified="true" sentiment="positive" size="2" slot="score-icon">
+          </score-icon-audience>
+          <span class="label label--small upper" slot="label">
+           Verified Hot
+          </span>
+          <span class="label--small" slot="description">
+           A special distinction awarded to the highest verified theatrical movies.
+          </span>
+          <select-checkbox slot="input" value="verified_hot">
+          </select-checkbox>
+         </select-label>
+         <select-label data-qa="option-upright" slot="row">
+          <score-icon-audience certified="false" sentiment="positive" size="2" slot="score-icon">
+          </score-icon-audience>
+          <span class="label label--small upper" slot="label">
+           Hot
+          </span>
+          <span class="label--small" slot="description">
+           At least 60% of user ratings for a movie or TV show are positive.
+          </span>
+          <select-checkbox slot="input" value="upright">
+          </select-checkbox>
+         </select-label>
+         <select-label data-qa="option-spilled" slot="row">
+          <score-icon-audience certified="false" sentiment="negative" size="2" slot="score-icon">
+          </score-icon-audience>
+          <span class="label label--small upper" slot="label">
+           Stale
+          </span>
+          <span class="label--small" slot="description">
+           Less than 60% of user ratings for a movie or TV show are positive.
+          </span>
+          <select-checkbox slot="input" value="spilled">
+          </select-checkbox>
+         </select-label>
+        </select-checkbox-group>
+        <button data-qa="apply-btn" slot="cta-2">
+         Apply
+        </button>
+       </bottom-sheet-menu>
+<bottom-sheet-menu data-discoveryfiltersmanager="bottomSheetMenu:cta1,cta2,hidden" data-filter="critics" data-qa="discovery-filter-critics-options" data-watchlistfiltersmanager="bottomSheetMenu:cta1,cta2,hidden" hidden="">
+        <span class="label" data-qa="title" slot="title">
+         Tomatometer
+         <sup>
+          ®
+         </sup>
+        </span>
+        <a class="a--xshort" data-qa="clear-all-btn" href="#" slot="cta-1">
+         Clear all
+        </a>
+        <a data-discoveryfiltersmanager="menuClose:click" data-qa="close-btn" data-watchlistfiltersmanager="menuClose:click" href="#" slot="close">
+         <rt-icon icon="close" size-pixel="20">
+         </rt-icon>
+         <span class="sr-only">
+          Close
+         </span>
+        </a>
+        <select-checkbox-group name="critics" slot="content">
+         <select-label data-qa="option-certified_fresh" slot="row">
+          <score-icon-critics certified="true" sentiment="positive" size="2" slot="score-icon">
+          </score-icon-critics>
+          <span class="label label--small upper" slot="label">
+           Certified Fresh
+          </span>
+          <span class="label--small" slot="description">
+           A special distinction awarded to the best reviewed movies and TV shows.
+          </span>
+          <select-checkbox slot="input" value="certified_fresh">
+          </select-checkbox>
+         </select-label>
+         <select-label data-qa="option-fresh" slot="row">
+          <score-icon-critics certified="false" sentiment="positive" size="2" slot="score-icon">
+          </score-icon-critics>
+          <span class="label label--small upper" slot="label">
+           Fresh
+          </span>
+          <span class="label--small" slot="description">
+           At least 60% of reviews for a movie or TV show are positive.
+          </span>
+          <select-checkbox slot="input" value="fresh">
+          </select-checkbox>
+         </select-label>
+         <select-label data-qa="option-rotten" slot="row">
+          <score-icon-critics certified="false" sentiment="negative" size="2" slot="score-icon">
+          </score-icon-critics>
+          <span class="label label--small upper" slot="label">
+           Rotten
+          </span>
+          <span class="label--small" slot="description">
+           Less than 60% of reviews for a movie or TV show are positive.
+          </span>
+          <select-checkbox slot="input" value="rotten">
+          </select-checkbox>
+         </select-label>
+        </select-checkbox-group>
+        <button data-qa="apply-btn" slot="cta-2">
+         Apply
+        </button>
+       </bottom-sheet-menu>
+<div class="discovery-tiles__wrap" data-qa="discovery-media-list">
+<div class="flex-container" data-ems-id="0a9b21a5-1ba8-433e-9bc4-1511cd5eac5d">
+          <media-info-tile>
+           <poster-tile data-qa="discovery-media-list-item" media-url="/m/always_lalisa" size-tshirt="none,xxx-large" slot="poster">
+            <rt-img alt="Always Lalisa" class="posterImage" loading="lazy" slot="thumbnail" src="https://resizing.flixster.com/3ZhhV3fyoICiIHeyIOQgnnFg6N4=/164x246/v2/https://resizing.flixster.com/MgVUH3mEAcnmnNGiC0vA--3mbDE=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzL2IwMGUyYmFlLWIyMGQtNDUzZC1hNTcxLTEzNjE2NjlmNTBlZS5qcGc=">
+            </rt-img>
+            <play-button data-ems-id="0a9b21a5-1ba8-433e-9bc4-1511cd5eac5d" data-mpx-id="2513596483897" data-public-id="lvyDJ_OVp4IN" data-type="Movie" data-videoplayeroverlaymanager="btnVideo:click" proxy-aria-label="Play the Always Lalisa Trailer" slot="play-button">
+            </play-button>
+           </poster-tile>
+           <a class="js-tile-link" data-ems-id="0a9b21a5-1ba8-433e-9bc4-1511cd5eac5d" data-qa="discovery-media-list-item-caption" data-track="scores" href="/m/always_lalisa" slot="meta-data">
+            <score-pairs-deprecated>
+             <score-icon-critics certified="false" sentiment="" size="1" slot="criticsScoreIcon">
+             </score-icon-critics>
+             <rt-text context="label" size="1" slot="criticsScore">
+             </rt-text>
+             <score-icon-audience certified="false" sentiment="positive" size="1" slot="audienceScoreIcon">
+             </score-icon-audience>
+             <rt-text context="label" size="1" slot="audienceScore">
+              100%
+             </rt-text>
+            </score-pairs-deprecated>
+            <rt-text data-qa="discovery-media-list-item-title" size="0.875">
+             Always Lalisa
+            </rt-text>
+            <rt-text data-qa="discovery-media-list-item-start-date" size="0.75">
+             Opened Oct 12, 2026
+            </rt-text>
+           </a>
+           <watchlist-button data-watchlistbuttonmanager="watchlistButton:click" ems-id="0a9b21a5-1ba8-433e-9bc4-1511cd5eac5d" media-title="Always Lalisa" media-type="Movie" slot="watchlist-button" state="unchecked">
+            <span slot="text">
+             Watchlist
+            </span>
+           </watchlist-button>
+          </media-info-tile>
+         </div>
+<div class="flex-container" data-ems-id="4b46de5f-f67d-45a3-8f10-8cad63fdc212">
+          <media-info-tile>
+           <poster-tile data-qa="discovery-media-list-item" media-url="/m/fresh_meat_2026" size-tshirt="none,xxx-large" slot="poster">
+            <rt-img alt="Fresh Meat" class="posterImage" loading="lazy" slot="thumbnail" src="https://resizing.flixster.com/aPON7Oq3m0olDkceDnUJ_HWqPRY=/164x246/v2/https://resizing.flixster.com/gMNGs2K9wUA0YnW6MqmKTzWQLsE=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzL2QyYTU1ZDVjLWY0YmYtNGEyNy1hMjVhLTNlODM3NmM1YWFhNy5qcGc=">
+            </rt-img>
+           </poster-tile>
+           <a class="js-tile-link" data-ems-id="4b46de5f-f67d-45a3-8f10-8cad63fdc212" data-qa="discovery-media-list-item-caption" data-track="scores" href="/m/fresh_meat_2026" slot="meta-data">
+            <score-pairs-deprecated>
+             <score-icon-critics certified="false" sentiment="" size="1" slot="criticsScoreIcon">
+             </score-icon-critics>
+             <rt-text context="label" size="1" slot="criticsScore">
+             </rt-text>
+             <score-icon-audience certified="false" sentiment="positive" size="1" slot="audienceScoreIcon">
+             </score-icon-audience>
+             <rt-text context="label" size="1" slot="audienceScore">
+              93%
+             </rt-text>
+            </score-pairs-deprecated>
+            <rt-text data-qa="discovery-media-list-item-title" size="0.875">
+             Fresh Meat
+            </rt-text>
+            <rt-text data-qa="discovery-media-list-item-start-date" size="0.75">
+             Opened Oct 12, 2026
+            </rt-text>
+           </a>
+           <watchlist-button data-watchlistbuttonmanager="watchlistButton:click" ems-id="4b46de5f-f67d-45a3-8f10-8cad63fdc212" media-title="Fresh Meat" media-type="Movie" slot="watchlist-button" state="unchecked">
+            <span slot="text">
+             Watchlist
+            </span>
+           </watchlist-button>
+          </media-info-tile>
+         </div>
+<div class="flex-container" data-ems-id="9e07531f-e95c-340d-8835-1647f9ab0c52">
+          <media-info-tile>
+           <poster-tile data-qa="discovery-media-list-item" media-url="/m/hadestown_the_musical" size-tshirt="none,xxx-large" slot="poster">
+            <rt-img alt="Hadestown: The Musical" class="posterImage" loading="lazy" slot="thumbnail" src="https://resizing.flixster.com/bV9ccWifBXlPCs9CiqV9lS7tH_c=/164x246/v2/https://resizing.flixster.com/B_mRrm0NB8bt15hqpYOvB15vd_g=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzL2QyYjkzOTQ3LTU4YzgtNGNlYS05MjFiLTYwNTAyMDgzMmUzMS5qcGc=">
+            </rt-img>
+            <play-button data-ems-id="9e07531f-e95c-340d-8835-1647f9ab0c52" data-mpx-id="2502944323826" data-public-id="IoB18ntzVLmP" data-type="Movie" data-videoplayeroverlaymanager="btnVideo:click" proxy-aria-label="Play the Hadestown: The Musical Trailer" slot="play-button">
+            </play-button>
+           </poster-tile>
+           <a class="js-tile-link" data-ems-id="9e07531f-e95c-340d-8835-1647f9ab0c52" data-qa="discovery-media-list-item-caption" data-track="scores" href="/m/hadestown_the_musical" slot="meta-data">
+            <score-pairs-deprecated>
+             <score-icon-critics certified="false" sentiment="positive" size="1" slot="criticsScoreIcon">
+             </score-icon-critics>
+             <rt-text context="label" size="1" slot="criticsScore">
+              97%
+             </rt-text>
+             <score-icon-audience certified="true" sentiment="positive" size="1" slot="audienceScoreIcon">
+             </score-icon-audience>
+             <rt-text context="label" size="1" slot="audienceScore">
+              98%
+             </rt-text>
+            </score-pairs-deprecated>
+            <rt-text data-qa="discovery-media-list-item-title" size="0.875">
+             Hadestown: The Musical
+            </rt-text>
+            <rt-text data-qa="discovery-media-list-item-start-date" size="0.75">
+             Re-released Oct 13, 2026
+            </rt-text>
+           </a>
+           <watchlist-button data-watchlistbuttonmanager="watchlistButton:click" ems-id="9e07531f-e95c-340d-8835-1647f9ab0c52" media-title="Hadestown: The Musical" media-type="Movie" slot="watchlist-button" state="unchecked">
+            <span slot="text">
+             Watchlist
+            </span>
+           </watchlist-button>
+          </media-info-tile>
+         </div>
+<div class="flex-container" data-ems-id="ea42505e-c7bd-3f76-bb3f-ee94f9618e69">
+          <media-info-tile>
+           <poster-tile data-qa="discovery-media-list-item" media-url="/m/i_fought_jon_moxley" size-tshirt="none,xxx-large" slot="poster">
+            <rt-img alt="I Fought Jon Moxley" class="posterImage" loading="lazy" slot="thumbnail" src="https://resizing.flixster.com/UkFNVccF4ABUluiWIlTxgsDbXWk=/164x246/v2/https://resizing.flixster.com/c6SJEIE04Dznnab86xLQ3Oua3cQ=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzL2IxM2Q3NWY2LWUxNDUtNDVkNC1hZmUzLTAyODNkNmMxNjk4Ny5qcGc=">
+            </rt-img>
+            <play-button data-ems-id="ea42505e-c7bd-3f76-bb3f-ee94f9618e69" data-mpx-id="2515873859668" data-public-id="FQeUn9q4R_1J" data-type="Movie" data-videoplayeroverlaymanager="btnVideo:click" proxy-aria-label="Play the I Fought Jon Moxley Trailer" slot="play-button">
+            </play-button>
+           </poster-tile>
+           <a class="js-tile-link" data-ems-id="ea42505e-c7bd-3f76-bb3f-ee94f9618e69" data-qa="discovery-media-list-item-caption" data-track="scores" href="/m/i_fought_jon_moxley" slot="meta-data">
+            <score-pairs-deprecated>
+             <score-icon-critics certified="false" sentiment="" size="1" slot="criticsScoreIcon">
+             </score-icon-critics>
+             <rt-text context="label" size="1" slot="criticsScore">
+             </rt-text>
+             <score-icon-audience certified="" sentiment="" size="1" slot="audienceScoreIcon">
+             </score-icon-audience>
+             <rt-text context="label" size="1" slot="audienceScore">
+             </rt-text>
+            </score-pairs-deprecated>
+            <rt-text data-qa="discovery-media-list-item-title" size="0.875">
+             I Fought Jon Moxley
+            </rt-text>
+            <rt-text data-qa="discovery-media-list-item-start-date" size="0.75">
+             Opened Oct 13, 2026
+            </rt-text>
+           </a>
+           <watchlist-button data-watchlistbuttonmanager="watchlistButton:click" ems-id="ea42505e-c7bd-3f76-bb3f-ee94f9618e69" media-title="I Fought Jon Moxley" media-type="Movie" slot="watchlist-button" state="unchecked">
+            <span slot="text">
+             Watchlist
+            </span>
+           </watchlist-button>
+          </media-info-tile>
+         </div>
+<div class="flex-container" data-ems-id="ba9968a1-a138-4b9e-9b70-322d06b9a667">
+          <media-info-tile>
+           <poster-tile data-qa="discovery-media-list-item" media-url="/m/obsession_2025" size-tshirt="none,xxx-large" slot="poster">
+            <rt-img alt="Obsession" class="posterImage" loading="lazy" slot="thumbnail" src="https://resizing.flixster.com/s4wu3RfWmBB4_gufVYJWX49BXlU=/164x246/v2/https://resizing.flixster.com/wciPMzUm5zbBhWKN24eGdoRfK8I=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzBlZDNhZmI5LTM3N2EtNGIyZC1iZTA5LTU0NzUyY2M2ZGYyYi5qcGc=">
+            </rt-img>
+            <play-button data-ems-id="ba9968a1-a138-4b9e-9b70-322d06b9a667" data-mpx-id="2491595331864" data-public-id="vV9AzmUjawke" data-type="Movie" data-videoplayeroverlaymanager="btnVideo:click" proxy-aria-label="Play the Obsession Trailer" slot="play-button">
+            </play-button>
+           </poster-tile>
+           <a class="js-tile-link" data-ems-id="ba9968a1-a138-4b9e-9b70-322d06b9a667" data-qa="discovery-media-list-item-caption" data-track="scores" href="/m/obsession_2025" slot="meta-data">
+            <score-pairs-deprecated>
+             <score-icon-critics certified="true" sentiment="positive" size="1" slot="criticsScoreIcon">
+             </score-icon-critics>
+             <rt-text context="label" size="1" slot="criticsScore">
+              93%
+             </rt-text>
+             <score-icon-audience certified="true" sentiment="positive" size="1" slot="audienceScoreIcon">
+             </score-icon-audience>
+             <rt-text context="label" size="1" slot="audienceScore">
+              94%
+             </rt-text>
+            </score-pairs-deprecated>
+            <rt-text data-qa="discovery-media-list-item-title" size="0.875">
+             Obsession
+            </rt-text>
+            <rt-text data-qa="discovery-media-list-item-start-date" size="0.75">
+             Re-released Oct 14, 2026
+            </rt-text>
+           </a>
+           <watchlist-button data-watchlistbuttonmanager="watchlistButton:click" ems-id="ba9968a1-a138-4b9e-9b70-322d06b9a667" media-title="Obsession" media-type="Movie" slot="watchlist-button" state="unchecked">
+            <span slot="text">
+             Watchlist
+            </span>
+           </watchlist-button>
+          </media-info-tile>
+         </div>
+<div class="flex-container" data-ems-id="0ffad954-c256-4d3d-964f-125f0609a3bf">
+          <media-info-tile>
+           <poster-tile data-qa="discovery-media-list-item" media-url="/m/jailer_2" size-tshirt="none,xxx-large" slot="poster">
+            <rt-img alt="Jailer 2" class="posterImage" loading="lazy" slot="thumbnail" src="https://resizing.flixster.com/59N3j7JJE-BFwVKr6uiF5KXlYVA=/164x246/v2/https://resizing.flixster.com/HC2-8JjCNtPjj4YWlDB1Haw3Obs=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzVjYjdhOGVhLWI5ZWEtNGIzNS04NzA3LTY2OWZmNzZiMmUwYS5qcGc=">
+            </rt-img>
+           </poster-tile>
+           <a class="js-tile-link" data-ems-id="0ffad954-c256-4d3d-964f-125f0609a3bf" data-qa="discovery-media-list-item-caption" data-track="scores" href="/m/jailer_2" slot="meta-data">
+            <score-pairs-deprecated>
+             <score-icon-critics certified="false" sentiment="positive" size="1" slot="criticsScoreIcon">
+             </score-icon-critics>
+             <rt-text context="label" size="1" slot="criticsScore">
+              91%
+             </rt-text>
+             <score-icon-audience certified="true" sentiment="positive" size="1" slot="audienceScoreIcon">
+             </score-icon-audience>
+             <rt-text context="label" size="1" slot="audienceScore">
+              93%
+             </rt-text>
+            </score-pairs-deprecated>
+            <rt-text data-qa="discovery-media-list-item-title" size="0.875">
+             Jailer 2
+            </rt-text>
+            <rt-text data-qa="discovery-media-list-item-start-date" size="0.75">
+             Opened Oct 15, 2026
+            </rt-text>
+           </a>
+           <watchlist-button data-watchlistbuttonmanager="watchlistButton:click" ems-id="0ffad954-c256-4d3d-964f-125f0609a3bf" media-title="Jailer 2" media-type="Movie" slot="watchlist-button" state="unchecked">
+            <span slot="text">
+             Watchlist
+            </span>
+           </watchlist-button>
+          </media-info-tile>
+         </div>
+</div>
+</body>
+</html>
