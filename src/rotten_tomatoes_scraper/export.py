@@ -60,7 +60,7 @@ def to_table(items: Iterable[Any]) -> str:
         raise ValueError(f"no table layout for {type(items[0]).__name__}; use json or csv")
     rows = [tuple(header)] + [tuple(str(c) for c in item.table_row()) for item in items]
     widths = [max(len(r[i]) for r in rows) for i in range(len(header))]
-    lines = ["  ".join(c.ljust(w) for c, w in zip(r, widths)).rstrip() for r in rows]
+    lines = ["  ".join(c.ljust(w) for c, w in zip(r, widths, strict=True)).rstrip() for r in rows]
     return "\n".join(lines) + "\n"
 
 

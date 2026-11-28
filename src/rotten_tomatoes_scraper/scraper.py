@@ -26,7 +26,8 @@ import difflib
 import logging
 import math
 import time
-from typing import Any, Callable
+from collections.abc import Callable
+from typing import Any
 
 from .errors import InvalidFilterError, NotFoundError, ParseError
 from .models import BrowseItem, BrowsePage, FilterOptions, MediaDetails, ReviewsPage, SearchResult

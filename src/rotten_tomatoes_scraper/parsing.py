@@ -268,7 +268,8 @@ def section(html: str, name: str) -> str:
 def _score(data: Any, kind: str) -> Score | None:
     if not isinstance(data, dict) or not data:
         return None
-    score = to_int(data.get("score"))
+    # Pages used to carry both "score": "93" and "scorePercent": "93%"; now only the latter.
+    score = to_int(data.get("scorePercent", data.get("score")))
     sentiment = data.get("sentiment")
     certified = data.get("certified")
     state_of = critics_state if kind in ("tomatometer", "top_critics") else audience_state

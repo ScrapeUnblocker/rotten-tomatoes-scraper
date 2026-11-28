@@ -1,5 +1,7 @@
 from __future__ import annotations
 
+import re
+
 import pytest
 from conftest import EMPTY_REVIEWS, fixture_html
 
@@ -45,6 +47,18 @@ def test_movie_scores(movie):
     }
     critics = movie.scores["tomatometer"]
     assert (critics.liked_count, critics.not_liked_count) == (474, 36)
+
+
+def test_movie_scores_from_score_percent_only():
+    # Current pages dropped "score" and keep only "scorePercent": "93%".
+    html = re.sub(r'"score":"\d+",', "", fixture_html("movie_oppenheimer_2023.html"))
+    assert '"score":' not in html
+    movie = parse_media(html, f"{RT}/m/oppenheimer_2023")
+    assert (movie.tomatometer, movie.tomatometer_state) == (93, "certified_fresh")
+    assert movie.top_critics_tomatometer == 95
+    assert (movie.popcornmeter, movie.popcornmeter_state) == (88, "verified_hot")
+    assert movie.audience_ratings == "25,000+ Ratings"
+    assert movie.verified_popcornmeter == 91
 
 
 def test_movie_info(movie):

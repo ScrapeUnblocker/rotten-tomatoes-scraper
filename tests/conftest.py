@@ -7,8 +7,9 @@ review cards). Audience reviewers' names and IDs are replaced. No test calls the
 
 from __future__ import annotations
 
+from collections.abc import Callable
 from pathlib import Path
-from typing import Any, Callable
+from typing import Any
 
 import pytest
 

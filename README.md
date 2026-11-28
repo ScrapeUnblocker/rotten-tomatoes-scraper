@@ -1,7 +1,7 @@
 # Rotten Tomatoes Scraper
 
 [![CI](https://github.com/ScrapeUnblocker/rotten-tomatoes-scraper/actions/workflows/ci.yml/badge.svg)](https://github.com/ScrapeUnblocker/rotten-tomatoes-scraper/actions/workflows/ci.yml)
-[![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-blue.svg)](https://www.python.org/)
+[![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue.svg)](https://www.python.org/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 [![Powered by ScrapeUnblocker](https://img.shields.io/badge/powered%20by-ScrapeUnblocker-orange.svg)](https://scrapeunblocker.com/?utm_source=github&utm_medium=integration&utm_campaign=example-repos)
 
@@ -54,7 +54,7 @@ Get an API key at [scrapeunblocker.com](https://scrapeunblocker.com/?utm_source=
 export SCRAPEUNBLOCKER_KEY=your_key_here
 ```
 
-Requires Python 3.9+. The only runtime dependency is the official [`scrapeunblocker`](https://docs.scrapeunblocker.com/sdks/python?utm_source=github&utm_medium=integration&utm_campaign=example-repos) SDK.
+Requires Python 3.11+. The only runtime dependency is the official [`scrapeunblocker`](https://docs.scrapeunblocker.com/sdks/python?utm_source=github&utm_medium=integration&utm_campaign=example-repos) SDK.
 
 ## CLI usage
 
@@ -299,7 +299,7 @@ make format    # ruff format .
 make test      # pytest -q
 ```
 
-The tests run fully offline. They use a fake client and trimmed snapshots of real Rotten Tomatoes pages (audience reviewers' names and IDs replaced), so they cost no API credits. CI runs lint and tests on Python 3.9 and 3.12.
+The tests run fully offline. They use a fake client and trimmed snapshots of real Rotten Tomatoes pages (audience reviewers' names and IDs replaced), so they cost no API credits. CI runs lint and tests on Python 3.11 and 3.13.
 
 ## Links
 

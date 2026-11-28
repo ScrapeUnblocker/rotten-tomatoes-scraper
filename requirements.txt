@@ -1,1 +1,1 @@
-scrapeunblocker>=0.11,<1
+scrapeunblocker>=0.22,<1
